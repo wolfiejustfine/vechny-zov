@@ -1,10 +1,12 @@
-# Вечный зов · 11.3
+# Вечный зов · 11.4
 
 [Открыть интерактивный музей](https://wolfiejustfine.github.io/vechny-zov/)
 
 Проследите судьбы семьи Савельевых в 19 сериях, исследуйте карту съёмок и посмотрите, как меняется Михайловка в 3D.
 
 [Герои](https://wolfiejustfine.github.io/vechny-zov/#people) · [Серии](https://wolfiejustfine.github.io/vechny-zov/#series) · [Статьи](https://wolfiejustfine.github.io/vechny-zov/#archive) · [Источники и версии](https://wolfiejustfine.github.io/vechny-zov/#evidence) · [Вопросы к фильму](https://wolfiejustfine.github.io/vechny-zov/#analysis) · [Видеотека СТкЗ](https://wolfiejustfine.github.io/vechny-zov/#videos)
+
+В разделе [«Люди»](https://wolfiejustfine.github.io/vechny-zov/?v=11.4#people) выберите последнюю просмотренную серию и откройте «Портреты». Нажмите на рисунок, чтобы перейти к герою, затем ещё раз, чтобы увеличить портрет. В полном режиме доступны 16 портретов. Рисунки созданы с помощью ИИ и подписаны «Иллюстрация».
 
 На главной можно начать с трёх статей без спойлеров. Выберите последнюю просмотренную серию, чтобы открыть вопросы и сравнения сцен. Новые тексты появляются после каждой из 19 серий.
 
