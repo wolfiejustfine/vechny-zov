@@ -1,12 +1,14 @@
-# Вечный зов · 10.10
+# Вечный зов · 11.3
 
 [Открыть интерактивный музей](https://wolfiejustfine.github.io/vechny-zov/)
 
 Проследите судьбы семьи Савельевых в 19 сериях, исследуйте карту съёмок и посмотрите, как меняется Михайловка в 3D.
 
-[Герои](https://wolfiejustfine.github.io/vechny-zov/#people) · [Серии](https://wolfiejustfine.github.io/vechny-zov/#series) · [Статьи](https://wolfiejustfine.github.io/vechny-zov/#archive) · [Вопросы к фильму](https://wolfiejustfine.github.io/vechny-zov/#analysis) · [Видеотека СТкЗ](https://wolfiejustfine.github.io/vechny-zov/#videos)
+[Герои](https://wolfiejustfine.github.io/vechny-zov/#people) · [Серии](https://wolfiejustfine.github.io/vechny-zov/#series) · [Статьи](https://wolfiejustfine.github.io/vechny-zov/#archive) · [Источники и версии](https://wolfiejustfine.github.io/vechny-zov/#evidence) · [Вопросы к фильму](https://wolfiejustfine.github.io/vechny-zov/#analysis) · [Видеотека СТкЗ](https://wolfiejustfine.github.io/vechny-zov/#videos)
 
 На главной можно начать с трёх статей без спойлеров. Выберите последнюю просмотренную серию, чтобы открыть вопросы и сравнения сцен. Новые тексты появляются после каждой из 19 серий.
+
+В архиве можно искать по имени, названию или коду и уточнять результаты по разделу, серии и типу источника. В статье [«Как спрятали каменный этаж»](https://wolfiejustfine.github.io/vechny-zov/#AR01) сопоставлены два свидетельства о съёмках в Тастубе.
 
 В видеотеке СТкЗ собраны пять частей разбора и шесть видеопортретов героев. Чтобы посмотреть их, выберите «Все материалы со спойлерами». В оглавлениях можно перейти к началу главы или сразу к нужным словам. Время окончания приблизительное. На YouTube поставьте видео на паузу вручную.
 
