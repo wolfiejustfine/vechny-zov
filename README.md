@@ -1,4 +1,4 @@
-# Вечный зов · 10.9
+# Вечный зов · 10.10
 
 [Открыть интерактивный музей](https://wolfiejustfine.github.io/vechny-zov/)
 
